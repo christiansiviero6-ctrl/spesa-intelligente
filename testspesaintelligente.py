@@ -5,8 +5,7 @@ import os
 st.set_page_config(page_title="Spesa Intelligente", page_icon="🛒", layout="wide")
 
 # Percorso del file generato dal bot
-percorso_json = r"C:\Users\hp 8300pro\source\repos\testspesaintelligente\testspesaintelligente\offerte.json"
-
+percorso_json = "offerte.json"
 # Se il file esiste leggiamo i dati del bot, altrimenti mostriamo una lista vuota
 if os.path.exists(percorso_json):
     with open(percorso_json, "r", encoding="utf-8") as f:
