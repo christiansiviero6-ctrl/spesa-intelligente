@@ -1,37 +1,107 @@
 [
     {
-        "supermercato": "Coop (Borgomanero)",
-        "prodotto": "Pasta Rummo 500g",
-        "prezzo": 0.89,
-        "reparto": "Dispensa",
-        "immagine": "https://placehold.co/400x300/e9ecef/495057?text=Pasta+Rummo"
-    },
-    {
-        "supermercato": "Esselunga (Novara)",
-        "prodotto": "Olio Carapelli 1L",
-        "prezzo": 5.99,
-        "reparto": "Dispensa",
-        "immagine": "https://placehold.co/400x300/e9ecef/495057?text=Olio+Carapelli"
-    },
-    {
-        "supermercato": "Coop (Novara)",
-        "prodotto": "Arance Tarocco 1kg",
-        "prezzo": 1.49,
-        "reparto": "Ortofrutta",
-        "immagine": "https://placehold.co/400x300/e9ecef/495057?text=Arance+Tarocco"
-    },
-    {
-        "supermercato": "Esselunga (Borgomanero)",
-        "prodotto": "Latte Scatola x4",
-        "prezzo": 3.2,
-        "reparto": "Freschi",
-        "immagine": "https://placehold.co/400x300/e9ecef/495057?text=Latte+UHT"
-    },
-    {
         "supermercato": "Carrefour (Novara)",
         "prodotto": "Tonno Rio Mare 4x80g",
         "prezzo": 4.15,
         "reparto": "Dispensa",
-        "immagine": "https://placehold.co/400x300/e9ecef/495057?text=Tonno+Rio+Mare"
+        "immagine": "https://images.unsplash.com/photo-1605807646983-377bc5a76493?w=400&q=80"
+    },
+    {
+        "supermercato": "Carrefour (Novara)",
+        "prodotto": "Mozzarella Santa Lucia 3x100g",
+        "prezzo": 2.99,
+        "reparto": "Freschi",
+        "immagine": "https://images.unsplash.com/photo-1596803244618-8dcb44f0531c?w=400&q=80"
+    },
+    {
+        "supermercato": "Carrefour (Novara)",
+        "prodotto": "Birra Moretti 66cl",
+        "prezzo": 1.15,
+        "reparto": "Bevande",
+        "immagine": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=400&q=80"
+    },
+    {
+        "supermercato": "Coop (Borgomanero)",
+        "prodotto": "Pasta Rummo 500g",
+        "prezzo": 0.89,
+        "reparto": "Dispensa",
+        "immagine": "https://images.unsplash.com/photo-1612965607446-25e1332775ae?w=400&q=80"
+    },
+    {
+        "supermercato": "Coop (Borgomanero)",
+        "prodotto": "Passata Mutti 700g",
+        "prezzo": 1.19,
+        "reparto": "Dispensa",
+        "immagine": "https://images.unsplash.com/photo-1582878401306-03f3cbf886b6?w=400&q=80"
+    },
+    {
+        "supermercato": "Coop (Borgomanero)",
+        "prodotto": "Caffè Lavazza Crema e Gusto 2x250g",
+        "prezzo": 4.99,
+        "reparto": "Dispensa",
+        "immagine": "https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=400&q=80"
+    },
+    {
+        "supermercato": "Conad (Novara)",
+        "prodotto": "Biscotti Gocciole Pavesi 500g",
+        "prezzo": 2.29,
+        "reparto": "Dispensa",
+        "immagine": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&q=80"
+    },
+    {
+        "supermercato": "Conad (Novara)",
+        "prodotto": "Olio Extra Vergine Farchioni 1L",
+        "prezzo": 7.49,
+        "reparto": "Dispensa",
+        "immagine": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&q=80"
+    },
+    {
+        "supermercato": "Conad (Novara)",
+        "prodotto": "Banane Chiquita 1kg",
+        "prezzo": 1.99,
+        "reparto": "Ortofrutta",
+        "immagine": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?w=400&q=80"
+    },
+    {
+        "supermercato": "Esselunga (Borgomanero)",
+        "prodotto": "Latte Fresco Granarolo 1L",
+        "prezzo": 1.59,
+        "reparto": "Freschi",
+        "immagine": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400&q=80"
+    },
+    {
+        "supermercato": "Esselunga (Borgomanero)",
+        "prodotto": "Grana Padano DOP 16 mesi 300g",
+        "prezzo": 4.8,
+        "reparto": "Freschi",
+        "immagine": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=400&q=80"
+    },
+    {
+        "supermercato": "Esselunga (Borgomanero)",
+        "prodotto": "Nutella Ferrero 750g",
+        "prezzo": 5.99,
+        "reparto": "Dispensa",
+        "immagine": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?w=400&q=80"
+    },
+    {
+        "supermercato": "Tigros (Provincia)",
+        "prodotto": "Petto di Pollo a fette 400g",
+        "prezzo": 4.5,
+        "reparto": "Macelleria",
+        "immagine": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=400&q=80"
+    },
+    {
+        "supermercato": "Tigros (Provincia)",
+        "prodotto": "Patatine San Carlo Classiche",
+        "prezzo": 1.35,
+        "reparto": "Dispensa",
+        "immagine": "https://images.unsplash.com/photo-1566478989037-e94674af6e0e?w=400&q=80"
+    },
+    {
+        "supermercato": "Tigros (Provincia)",
+        "prodotto": "Coca Cola 2x1.5L",
+        "prezzo": 2.89,
+        "reparto": "Bevande",
+        "immagine": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400&q=80"
     }
 ]
